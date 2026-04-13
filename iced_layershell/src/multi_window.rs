@@ -325,7 +325,7 @@ where
         display: DisplayWrapper,
     ) -> Self {
         let shell = Shell::new(self.proxy.clone());
-        let mut new_compositor = C::new(self.compositor_settings, display, window.clone(), shell)
+        let mut new_compositor = C::new(self.compositor_settings.clone(), display, window.clone(), shell)
             .await
             .expect("Cannot create compositer");
         for font in self.fonts.clone() {

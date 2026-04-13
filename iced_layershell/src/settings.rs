@@ -18,6 +18,9 @@ pub struct VirtualKeyboardSettings {
 /// different from [`crate::Settings`], it does not contain the field of flags
 #[derive(Debug)]
 pub struct Settings {
+    /// Represents the sets of limits an adapter/device supports.
+    pub limits: Option<Vec<wgpu::Limits>>,
+    
     /// The identifier of the application.
     ///
     /// If provided, this identifier may be used to identify the application or
@@ -60,6 +63,7 @@ pub struct Settings {
 impl Default for Settings {
     fn default() -> Self {
         Settings {
+            limits: None,
             id: None,
             fonts: Vec::new(),
             layer_settings: LayerShellSettings::default(),

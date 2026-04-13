@@ -66,16 +66,16 @@ rwh_05 = { package = "raw-window-handle", version = "0.5.2", features = [
 ] }
 rwh_06 = { package = "raw-window-handle", version = "0.6", features = ["std"] }
 
-iced = "0.14"
-iced_runtime = "0.14"
-iced_core = "0.14"
-iced_program = "0.14"
-iced_renderer = "0.14"
-iced_futures = "0.14"
-iced_graphics = "0.14"
-iced_debug = "0.14"
-iced_devtools = "0.14"
-iced_widget = "0.14"
+iced = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_runtime = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_core = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_program = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_renderer = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_futures = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_graphics = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_debug = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_devtools = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
+iced_widget = {git = "https://github.com/Andrewkoro105/iced_with_wgpu_limit_settings.git", branch = "feature/wgpu_limit_settings"}
 window_clipboard = "0.5.0"
 
 bitflags = "2.11.0"
